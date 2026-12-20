@@ -1,0 +1,15 @@
+{
+  "n_clusters": 10,
+  "mapping": {
+    "cluster_0": "idle",
+    "cluster_1": "idle",
+    "cluster_2": "idle",
+    "cluster_3": "idle",
+    "cluster_4": "idle",
+    "cluster_5": "idle",
+    "cluster_6": "idle",
+    "cluster_7": "idle",
+    "cluster_8": "idle",
+    "cluster_9": "idle"
+  }
+}

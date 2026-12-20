@@ -1,4 +1,7 @@
 {
-  "dance": 0,
-  "weight": 1
+  "punch": 0,
+  "defense": 1,
+  "dodge": 2,
+  "idle": 3,
+  "kick": 4
 }

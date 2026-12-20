@@ -1,11 +1,15 @@
+# scripts/p2_create_dataset.py (KNN 지도학습용 5클래스 데이터셋 생성 - punch 반영)
+
 from pathlib import Path
-from collections import defaultdict
 import json
-import pandas as pd
 import numpy as np
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# 직접 정리한 클래스 폴더 경로 (by_class를 검수해 쓸 경우 아래 주석으로 교체)
 INPUT_DIR = ROOT / "data" / "raw_keypoints"
+# INPUT_DIR = ROOT / "data" / "clustered_clips" / "by_class"
 OUTPUT_DIR = ROOT / "data" / "dataset"
 
 SEQ_LENGTH = 30
@@ -13,281 +17,266 @@ STRIDE = 15
 VAL_RATIO = 0.2
 SEED = 42
 
+# 고정 5클래스 라벨 ID (idle 폴더가 없어도 labels.json에 항상 포함됨)
+CLASSES = ["punch", "defense", "dodge", "idle", "kick"]
+CLASS_TO_ID = {name: i for i, name in enumerate(CLASSES)}
+
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def load_raw_keypoints(path):
+    """
+    Return:
+        motion: (T, 33, 3) float32
+        frame_ids: (T,) int64
+    """
     if path.suffix == ".npy":
         motion = np.load(path)
-
-        if motion.ndim == 3 and motion.shape[1:] == (33, 3):
-            return motion
-
-        raise ValueError(f"Invalid processed data shape: {motion.shape}")
+        if motion.ndim != 3 or motion.shape[1:] != (33, 3):
+            raise ValueError(f"Invalid processed data shape: {motion.shape}")
+        if len(motion) == 0:
+            return None, None
+        frame_ids = np.arange(len(motion), dtype=np.int64)
+        return motion.astype(np.float32), frame_ids
 
     elif path.suffix == ".npz":
-        data = np.load(path, allow_pickle=True)["data"]
+        with np.load(path, allow_pickle=True) as npz:
+            if "data" not in npz:
+                raise ValueError(f"Missing 'data' key in npz file: {path}")
+            data = npz["data"]
+        if len(data) == 0:
+            return None, None
 
         df = pd.DataFrame(
             data,
-            columns=["frame", "landmark", "x", "y", "z", "visibility"]
+            columns=["frame", "landmark", "x", "y", "z", "visibility"],
         )
 
         pts_seq = []
-
-        for _, group in df.groupby("frame"):
+        frame_ids = []
+        for frame_id, group in df.groupby("frame"):
             group = group.sort_values("landmark")
-            pts = group[["x", "y", "z"]].values
+            pts = group[["x", "y", "z"]].to_numpy(dtype=np.float32)
+            if pts.shape != (33, 3):
+                continue
             pts_seq.append(pts)
+            frame_ids.append(int(round(float(frame_id))))
 
-        return np.array(pts_seq)
+        if not pts_seq:
+            return None, None
 
-    raise ValueError(f"Unsupported file format: {path.suffix}")
+        return np.asarray(pts_seq, dtype=np.float32), np.asarray(
+            frame_ids, dtype=np.int64
+        )
 
-
-def compute_joint_angle(a, b, c):
-   
-    ba = a - b
-    bc = c - b
-    norm_ba = np.linalg.norm(ba, axis=1, keepdims=True) + 1e-8
-    norm_bc = np.linalg.norm(bc, axis=1, keepdims=True) + 1e-8
-    cos_angle = np.sum(ba * bc, axis=1, keepdims=True) / (norm_ba * norm_bc)
-    return np.arccos(np.clip(cos_angle, -1.0, 1.0))
+    else:
+        raise ValueError(f"Unsupported file format: {path.suffix}")
 
 
-def extract_custom_features(motion):
-
-    T = motion.shape[0]
-
-
-    pos_flat = motion.reshape(T, 99)
-
-
-    vel_flat = np.diff(motion, axis=0, prepend=motion[0:1]).reshape(T, 99)
-
-    
-    wrist_dist = np.linalg.norm(motion[:, 15] - motion[:, 16], axis=1, keepdims=True)
-    ankle_dist = np.linalg.norm(motion[:, 27] - motion[:, 28], axis=1, keepdims=True)
-    l_hip_wrist = np.linalg.norm(motion[:, 23] - motion[:, 15], axis=1, keepdims=True)
-    r_hip_wrist = np.linalg.norm(motion[:, 24] - motion[:, 16], axis=1, keepdims=True)
-
-
-    l_elbow_angle = compute_joint_angle(motion[:, 11], motion[:, 13], motion[:, 15])
-    r_elbow_angle = compute_joint_angle(motion[:, 12], motion[:, 14], motion[:, 16])
-    l_knee_angle = compute_joint_angle(motion[:, 23], motion[:, 25], motion[:, 27])
-    r_knee_angle = compute_joint_angle(motion[:, 24], motion[:, 26], motion[:, 28])
-
-    features = np.concatenate([
-        pos_flat,
-        vel_flat,
-        wrist_dist,
-        ankle_dist,
-        l_hip_wrist,
-        r_hip_wrist,
-        l_elbow_angle,
-        r_elbow_angle,
-        l_knee_angle,
-        r_knee_angle,
-    ], axis=1)
-
-    return features  
-
-
-def extract_motion_descriptor(motion):
-
-    l_wrist_speed = np.linalg.norm(np.diff(motion[:, 15], axis=0), axis=1).mean()
-    r_wrist_speed = np.linalg.norm(np.diff(motion[:, 16], axis=0), axis=1).mean()
-
-    fast_wrist = max(l_wrist_speed, r_wrist_speed)
-    slow_wrist = min(l_wrist_speed, r_wrist_speed) + 1e-8
-    asymmetry_ratio = fast_wrist / slow_wrist
-
-    hip_y_range = np.ptp((motion[:, 23, 1] + motion[:, 24, 1]) / 2.0)
-
-    ankle_speed = (
-        np.linalg.norm(np.diff(motion[:, 27], axis=0), axis=1).mean() +
-        np.linalg.norm(np.diff(motion[:, 28], axis=0), axis=1).mean()
-    ) / 2.0
-
-    upper_speed = (l_wrist_speed + r_wrist_speed) / 2.0
-
-    return np.array([asymmetry_ratio, hip_y_range, ankle_speed, upper_speed], dtype=np.float32)
-
-
-def generate_labels_from_motions(motions, n_clusters=3, seed=42):
-
-    descriptors = np.array([extract_motion_descriptor(m) for m in motions])
-
-    mean = descriptors.mean(axis=0, keepdims=True)
-    std = descriptors.std(axis=0, keepdims=True) + 1e-8
-    norm_desc = (descriptors - mean) / std
-
-    rng = np.random.default_rng(seed)
-    k = min(n_clusters, len(norm_desc))
-    init_idx = rng.choice(len(norm_desc), size=k, replace=False)
-    centroids = norm_desc[init_idx].copy()
-
-    
-    cluster_ids = np.zeros(len(norm_desc), dtype=int)
-    for _ in range(50):
-        dists = np.linalg.norm(norm_desc[:, None, :] - centroids[None, :, :], axis=2)
-        new_ids = np.argmin(dists, axis=1)
-        if np.array_equal(cluster_ids, new_ids):
-            break
-        cluster_ids = new_ids
-        for c in range(k):
-            members = norm_desc[cluster_ids == c]
-            if len(members) > 0:
-                centroids[c] = members.mean(axis=0)
-
-    
-    cluster_stats = {}
-    for c in range(k):
-        members = descriptors[cluster_ids == c]
-        cluster_stats[c] = members.mean(axis=0) if len(members) > 0 else np.zeros(4)
-
-    remaining = set(range(k))
-    cluster_to_name = {}
-
-    
-    tennis_c = max(remaining, key=lambda c: cluster_stats[c][0])
-    cluster_to_name[tennis_c] = "tennis"
-    remaining.remove(tennis_c)
-
-    
-    if remaining:
-        weight_c = max(remaining, key=lambda c: cluster_stats[c][1] - cluster_stats[c][2] * 5.0)
-        cluster_to_name[weight_c] = "weight"
-        remaining.remove(weight_c)
-
-    
-    for c in remaining:
-        cluster_to_name[c] = "dance"
-
-    return [cluster_to_name[cid] for cid in cluster_ids]
-
-
-def create_sequences(features):
-
-    if features.ndim != 2:
-        raise ValueError(f"Invalid feature shape: {features.shape}")
-
-    if not np.isfinite(features).all():
-        raise ValueError("Features contain NaN or Inf")
-
-    D = features.shape[1]
+def create_sequences(motion, frame_ids):
     sequences = []
+    frame_ranges = []
 
-    for start in range(0, len(features) - SEQ_LENGTH + 1, STRIDE):
-        clip = features[start:start + SEQ_LENGTH]
-        sequences.append(clip.reshape(SEQ_LENGTH, D))
+    for start in range(0, len(motion) - SEQ_LENGTH + 1, STRIDE):
+        clip = motion[start : start + SEQ_LENGTH]
+        if not np.isfinite(clip).all():
+            continue
+        sequences.append(clip.reshape(SEQ_LENGTH, 99).astype(np.float32))
+        frame_ranges.append(
+            (int(frame_ids[start]), int(frame_ids[start + SEQ_LENGTH - 1]))
+        )
 
-    return sequences
+    return sequences, frame_ranges
 
 
-def split_video_paths(paths, rng):
-
+def split_video_paths(paths, rng, class_name):
+    """
+    영상 파일 단위로 train/val 분할 (동일 영상 윈도우 누수 방지).
+    영상이 1개뿐인 클래스는 오류 없이 train에만 넣고 안내 출력.
+    """
     paths = list(paths)
     rng.shuffle(paths)
 
     if len(paths) < 2:
-        raise ValueError(
-            "Each class needs at least two videos "
-            "for train/validation splitting."
+        print(
+            f"  [Notice] '{class_name}' 클래스 영상이 1개뿐이라 train에만 포함합니다."
         )
+        return paths, []
 
     n_val = max(1, round(len(paths) * VAL_RATIO))
     n_val = min(n_val, len(paths) - 1)
-
     return paths[n_val:], paths[:n_val]
 
 
 def build_dataset():
     rng = np.random.default_rng(SEED)
 
-    all_paths = sorted(
-        list(INPUT_DIR.rglob("*.npz")) + list(INPUT_DIR.rglob("*.npy"))
-    )
+    if not INPUT_DIR.exists():
+        raise FileNotFoundError(f"Input directory not found: {INPUT_DIR}")
 
-    if not all_paths:
-        raise RuntimeError(f"No keypoint files found in: {INPUT_DIR}")
+    all_subdirs = sorted(p for p in INPUT_DIR.iterdir() if p.is_dir())
+    class_dirs = [p for p in all_subdirs if p.name.lower() in CLASS_TO_ID]
+    ignored_dirs = [p.name for p in all_subdirs if p.name.lower() not in CLASS_TO_ID]
 
-    motions = [load_raw_keypoints(p) for p in all_paths]
-    auto_class_names = generate_labels_from_motions(motions, n_clusters=3, seed=SEED)
-
-    grouped_items = defaultdict(list)
-    for path, motion, class_name in zip(all_paths, motions, auto_class_names):
-        features = extract_custom_features(motion)  # [TODO 1 적용] (T, 206)
-        grouped_items[class_name].append((path, features))
-
-    
-    valid_classes = {k: v for k, v in grouped_items.items() if len(v) >= 2}
-    small_classes = {k: v for k, v in grouped_items.items() if len(v) < 2}
-    if small_classes and valid_classes:
-        largest_class = max(valid_classes.keys(), key=lambda k: len(valid_classes[k]))
-        for k, v in small_classes.items():
-            print(f"Notice: Class '{k}' has only {len(v)} video(s), merging into '{largest_class}'.")
-            valid_classes[largest_class].extend(v)
-        grouped_items = valid_classes
-
-    class_names = sorted(grouped_items.keys())
-    labels = {name: i for i, name in enumerate(class_names)}
-
-    X_train, y_train = [], []
-    X_val, y_val = [], []
-
-    for class_name in class_names:
-        label = labels[class_name]
-        items = grouped_items[class_name]
-
-        train_items, val_items = split_video_paths(items, rng)
-
-        print(f"\nClass (auto-generated): {class_name}")
-        print(f"  Train videos: {len(train_items)}")
-        print(f"  Val videos:   {len(val_items)}")
-
-        for split, selected_items in [
-            ("train", train_items),
-            ("val", val_items),
-        ]:
-            for path, features in selected_items:
-                sequences = create_sequences(features)
-
-                if not sequences:
-                    print(f"  Skipped (too short): {path.name}")
-                    continue
-
-                if split == "train":
-                    X_train.extend(sequences)
-                    y_train.extend([label] * len(sequences))
-                else:
-                    X_val.extend(sequences)
-                    y_val.extend([label] * len(sequences))
-
-    if not X_train or not X_val:
-        raise RuntimeError(
-            "No valid training or validation sequences were created."
+    if ignored_dirs:
+        print(
+            f"[Notice] 클래스명({CLASSES})과 일치하지 않아 제외된 폴더: {ignored_dirs}"
         )
 
-    X_train = np.asarray(X_train, dtype=np.float32)
-    X_val = np.asarray(X_val, dtype=np.float32)
-    y_train = np.asarray(y_train, dtype=np.int64)
-    y_val = np.asarray(y_val, dtype=np.int64)
+    if not class_dirs:
+        raise RuntimeError(
+            f"No valid class folders ({CLASSES}) found inside {INPUT_DIR}.\n"
+            "클립들을 punch/, defense/, dodge/, kick/ (선택: idle/) 폴더에 넣고 실행하거나 "
+            "INPUT_DIR을 검수 완료된 폴더 경로로 변경하세요."
+        )
 
-    np.save(OUTPUT_DIR / "X_train.npy", X_train)
-    np.save(OUTPUT_DIR / "y_train.npy", y_train)
-    np.save(OUTPUT_DIR / "X_val.npy", X_val)
-    np.save(OUTPUT_DIR / "y_val.npy", y_val)
+    found_names = {d.name.lower() for d in class_dirs}
+    if "idle" not in found_names:
+        print(
+            "[Notice] idle/ 폴더가 없습니다. KNN 거리·확률 임계값 폴백으로 "
+            "4개 핵심 동작 외 자세를 idle로 판정합니다. (걷기·대기 영상이 있다면 추가 권장)"
+        )
+
+    X_train, y_train, meta_train = [], [], []
+    X_val, y_val, meta_val = [], [], []
+
+    for class_dir in class_dirs:
+        cls_name = class_dir.name.lower()
+        label = CLASS_TO_ID[cls_name]
+
+        paths = sorted(
+            set(class_dir.rglob("*.npz")) | set(class_dir.rglob("*.npy"))
+        )
+        if not paths:
+            print(f"\nClass: {cls_name} -> 파일 없음, 건너뜀")
+            continue
+
+        train_paths, val_paths = split_video_paths(paths, rng, cls_name)
+
+        print(f"\nClass: {cls_name} (id={label})")
+        print(f"  Train videos: {len(train_paths)}")
+        print(f"  Val videos:   {len(val_paths)}")
+
+        for split, selected_paths in [("train", train_paths), ("val", val_paths)]:
+            for path in selected_paths:
+                motion, frame_ids = load_raw_keypoints(path)
+                if motion is None:
+                    print(f"  [{split}] Skipped (empty/invalid): {path.name}")
+                    continue
+
+                sequences, frame_ranges = create_sequences(motion, frame_ids)
+                if not sequences:
+                    print(
+                        f"  [{split}] Skipped (shorter than {SEQ_LENGTH} valid frames): "
+                        f"{path.name}"
+                    )
+                    continue
+
+                rel_path = str(path.relative_to(ROOT)).replace("\\", "/")
+                for seq, (start_f, end_f) in zip(sequences, frame_ranges):
+                    item = {
+                        "split": split,
+                        "class_name": cls_name,
+                        "label": int(label),
+                        "video_name": path.stem,
+                        "video_path": rel_path,
+                        "start_frame": start_f,
+                        "end_frame": end_f,
+                    }
+                    if split == "train":
+                        X_train.append(seq)
+                        y_train.append(label)
+                        meta_train.append(item)
+                    else:
+                        X_val.append(seq)
+                        y_val.append(label)
+                        meta_val.append(item)
+
+                print(
+                    f"  [{split}] Loaded {len(sequences)} sequences <- {path.name}"
+                )
+
+    if not X_train:
+        raise RuntimeError(
+            "No valid training sequences were created. Check video lengths or SEQ_LENGTH."
+        )
+
+    X_train_arr = np.asarray(X_train, dtype=np.float32)
+    y_train_arr = np.asarray(y_train, dtype=np.int64)
+    X_val_arr = (
+        np.asarray(X_val, dtype=np.float32)
+        if X_val
+        else np.empty((0, SEQ_LENGTH, 99), dtype=np.float32)
+    )
+    y_val_arr = (
+        np.asarray(y_val, dtype=np.int64)
+        if y_val
+        else np.empty((0,), dtype=np.int64)
+    )
+
+    X_all_arr = (
+        np.concatenate([X_train_arr, X_val_arr], axis=0)
+        if len(X_val_arr) > 0
+        else X_train_arr.copy()
+    )
+    y_all_arr = (
+        np.concatenate([y_train_arr, y_val_arr], axis=0)
+        if len(y_val_arr) > 0
+        else y_train_arr.copy()
+    )
+    meta_all = meta_train + meta_val
+
+    np.save(OUTPUT_DIR / "X_train.npy", X_train_arr)
+    np.save(OUTPUT_DIR / "y_train.npy", y_train_arr)
+    np.save(OUTPUT_DIR / "X_val.npy", X_val_arr)
+    np.save(OUTPUT_DIR / "y_val.npy", y_val_arr)
+    np.save(OUTPUT_DIR / "X_all.npy", X_all_arr)
+    np.save(OUTPUT_DIR / "y_all.npy", y_all_arr)
 
     with open(OUTPUT_DIR / "labels.json", "w", encoding="utf-8") as f:
-        json.dump(labels, f, indent=2, ensure_ascii=False)
+        json.dump(CLASS_TO_ID, f, indent=2, ensure_ascii=False)
+    with open(OUTPUT_DIR / "meta_train.json", "w", encoding="utf-8") as f:
+        json.dump(meta_train, f, indent=2, ensure_ascii=False)
+    with open(OUTPUT_DIR / "meta_val.json", "w", encoding="utf-8") as f:
+        json.dump(meta_val, f, indent=2, ensure_ascii=False)
+    with open(OUTPUT_DIR / "meta_all.json", "w", encoding="utf-8") as f:
+        json.dump(meta_all, f, indent=2, ensure_ascii=False)
+
+    dataset_config = {
+        "seq_length": SEQ_LENGTH,
+        "stride": STRIDE,
+        "val_ratio": VAL_RATIO,
+        "seed": SEED,
+        "input_dir": str(INPUT_DIR.relative_to(ROOT)).replace("\\", "/"),
+        "num_train_sequences": int(len(X_train_arr)),
+        "num_val_sequences": int(len(X_val_arr)),
+    }
+    with open(OUTPUT_DIR / "dataset_config.json", "w", encoding="utf-8") as f:
+        json.dump(dataset_config, f, indent=2, ensure_ascii=False)
 
     print("\nDataset created successfully!")
-    print("X_train:", X_train.shape)
-    print("y_train:", y_train.shape)
-    print("X_val:  ", X_val.shape)
-    print("y_val:  ", y_val.shape)
-    print("Labels: ", labels)
+    print("X_train:", X_train_arr.shape, "| y_train:", y_train_arr.shape)
+    print("X_val:  ", X_val_arr.shape, "| y_val:  ", y_val_arr.shape)
+    print("Labels: ", CLASS_TO_ID)
+    print("\nSequence counts per class:")
+    train_cnt = np.bincount(y_train_arr, minlength=len(CLASSES))
+    val_cnt = (
+        np.bincount(y_val_arr, minlength=len(CLASSES))
+        if len(y_val_arr) > 0
+        else np.zeros(len(CLASSES), dtype=np.int64)
+    )
+    empty_classes = []
+    for name, idx in CLASS_TO_ID.items():
+        print(f"  {name:7s}: train={train_cnt[idx]:4d}, val={val_cnt[idx]:4d}")
+        if train_cnt[idx] == 0:
+            empty_classes.append(name)
+
+    if empty_classes:
+        print(
+            f"\n[Warn] 학습 시퀀스가 0개인 클래스가 있습니다: {empty_classes}\n"
+            f"  -> {INPUT_DIR} 아래 해당 폴더명, 파일(.npz/.npy) 존재 여부, "
+            f"SEQ_LENGTH({SEQ_LENGTH}) 이상 프레임 여부를 확인하세요."
+        )
 
 
 if __name__ == "__main__":

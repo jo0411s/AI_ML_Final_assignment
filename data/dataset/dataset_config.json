@@ -1,0 +1,9 @@
+{
+  "seq_length": 30,
+  "stride": 15,
+  "val_ratio": 0.2,
+  "seed": 42,
+  "input_dir": "data/raw_keypoints",
+  "num_train_sequences": 355,
+  "num_val_sequences": 117
+}

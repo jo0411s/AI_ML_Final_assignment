@@ -1,0 +1,30 @@
+{
+  "model": "KNN",
+  "reference_split": "train + val",
+  "num_ref_sequences": 472,
+  "metric": "euclidean",
+  "k": 1,
+  "align_yaw": true,
+  "feature_weights": {
+    "pos": 1.0,
+    "speed": 1.2,
+    "angle": 1.2,
+    "extra": 1.5
+  },
+  "thresholds": {
+    "punch": 9.5149,
+    "defense": 6.2092,
+    "dodge": 9.0536,
+    "idle": null,
+    "kick": 15.9665
+  },
+  "validation": {
+    "num_val_sequences": 117,
+    "raw_accuracy": 0.8547,
+    "raw_balanced_accuracy": 0.7814,
+    "final_accuracy": 0.8376,
+    "final_balanced_accuracy": 0.7632,
+    "rejected_low_prob": 0,
+    "rejected_far_dist": 5
+  }
+}

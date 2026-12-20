@@ -1,0 +1,1055 @@
+[
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 45,
+    "end_frame": 74
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 60,
+    "end_frame": 89
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 75,
+    "end_frame": 104
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 90,
+    "end_frame": 119
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 105,
+    "end_frame": 134
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 120,
+    "end_frame": 149
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 135,
+    "end_frame": 164
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 150,
+    "end_frame": 179
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 165,
+    "end_frame": 194
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 180,
+    "end_frame": 209
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 195,
+    "end_frame": 224
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 210,
+    "end_frame": 239
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 225,
+    "end_frame": 254
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 240,
+    "end_frame": 269
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008",
+    "video_path": "data/raw_keypoints/defense/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg007_f0714-1008.npz",
+    "start_frame": 255,
+    "end_frame": 284
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 45,
+    "end_frame": 74
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 60,
+    "end_frame": 89
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 75,
+    "end_frame": 104
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 90,
+    "end_frame": 119
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 105,
+    "end_frame": 134
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 120,
+    "end_frame": 149
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 135,
+    "end_frame": 164
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 150,
+    "end_frame": 179
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 165,
+    "end_frame": 194
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 180,
+    "end_frame": 209
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 195,
+    "end_frame": 224
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 210,
+    "end_frame": 239
+  },
+  {
+    "split": "val",
+    "class_name": "defense",
+    "label": 1,
+    "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+    "video_path": "data/raw_keypoints/defense/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+    "start_frame": 225,
+    "end_frame": 254
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg009_f0892-0941",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg009_f0892-0941.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg009_f0892-0941",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg009_f0892-0941.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 45,
+    "end_frame": 74
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 60,
+    "end_frame": 89
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 75,
+    "end_frame": 104
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 90,
+    "end_frame": 119
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 105,
+    "end_frame": 134
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 120,
+    "end_frame": 149
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 135,
+    "end_frame": 164
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 150,
+    "end_frame": 179
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 165,
+    "end_frame": 194
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 180,
+    "end_frame": 209
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 195,
+    "end_frame": 224
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 210,
+    "end_frame": 239
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "하이바_스쿼트_정면_자세체크용_seg000_f0000-0255",
+    "video_path": "data/raw_keypoints/dodge/하이바_스쿼트_정면_자세체크용_seg000_f0000-0255.npz",
+    "start_frame": 225,
+    "end_frame": 254
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "Comment_faire_des_squat___#sport_#workout_#squat_#squats_#sportalamaison_#homeworkout_seg004_f0184-0216",
+    "video_path": "data/raw_keypoints/dodge/Comment_faire_des_squat___#sport_#workout_#squat_#squats_#sportalamaison_#homeworkout_seg004_f0184-0216.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg004_f0330-0408.npz",
+    "start_frame": 45,
+    "end_frame": 74
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg011_f0740-0775",
+    "video_path": "data/raw_keypoints/dodge/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg011_f0740-0775.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "Comment_faire_des_squat___#sport_#workout_#squat_#squats_#sportalamaison_#homeworkout_seg002_f0101-0132",
+    "video_path": "data/raw_keypoints/dodge/Comment_faire_des_squat___#sport_#workout_#squat_#squats_#sportalamaison_#homeworkout_seg002_f0101-0132.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg008_f0841-0891",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg008_f0841-0891.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg008_f0841-0891",
+    "video_path": "data/raw_keypoints/dodge/대다수가_잘못하고_있는_스쿼트_자세_seg008_f0841-0891.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "🥊_MASTER_BOXING_DEFENSE_DIGITS!_🔥#Boxing_#BoxingTraining_#BoxingDefense_#HeadMovement_#boxingskills_seg004_f0202-0234",
+    "video_path": "data/raw_keypoints/dodge/🥊_MASTER_BOXING_DEFENSE_DIGITS!_🔥#Boxing_#BoxingTraining_#BoxingDefense_#HeadMovement_#boxingskills_seg004_f0202-0234.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg016_f1119-1168",
+    "video_path": "data/raw_keypoints/dodge/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg016_f1119-1168.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "dodge",
+    "label": 2,
+    "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg016_f1119-1168",
+    "video_path": "data/raw_keypoints/dodge/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg016_f1119-1168.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "idle",
+    "label": 3,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg000_f0000-0058",
+    "video_path": "data/raw_keypoints/idle/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg000_f0000-0058.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "idle",
+    "label": 3,
+    "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg000_f0000-0058",
+    "video_path": "data/raw_keypoints/idle/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg000_f0000-0058.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Want_strong_kicks__Try_these_tips_seg003_f0136-0195",
+    "video_path": "data/raw_keypoints/kick/Want_strong_kicks__Try_these_tips_seg003_f0136-0195.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Want_strong_kicks__Try_these_tips_seg003_f0136-0195",
+    "video_path": "data/raw_keypoints/kick/Want_strong_kicks__Try_these_tips_seg003_f0136-0195.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Want_strong_kicks__Try_these_tips_seg003_f0136-0195",
+    "video_path": "data/raw_keypoints/kick/Want_strong_kicks__Try_these_tips_seg003_f0136-0195.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg002_f0104-0175",
+    "video_path": "data/raw_keypoints/kick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg002_f0104-0175.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg002_f0104-0175",
+    "video_path": "data/raw_keypoints/kick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg002_f0104-0175.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg002_f0104-0175",
+    "video_path": "data/raw_keypoints/kick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg002_f0104-0175.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Want_strong_kicks__Try_these_tips_seg000_f0000-0046",
+    "video_path": "data/raw_keypoints/kick/Want_strong_kicks__Try_these_tips_seg000_f0000-0046.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Want_strong_kicks__Try_these_tips_seg000_f0000-0046",
+    "video_path": "data/raw_keypoints/kick/Want_strong_kicks__Try_these_tips_seg000_f0000-0046.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Want_strong_kicks__Try_these_tips_seg002_f0092-0135",
+    "video_path": "data/raw_keypoints/kick/Want_strong_kicks__Try_these_tips_seg002_f0092-0135.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg013_f0577-0629",
+    "video_path": "data/raw_keypoints/kick/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg013_f0577-0629.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg013_f0577-0629",
+    "video_path": "data/raw_keypoints/kick/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg013_f0577-0629.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336",
+    "video_path": "data/raw_keypoints/kick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336",
+    "video_path": "data/raw_keypoints/kick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg001_f0075-0139",
+    "video_path": "data/raw_keypoints/kick/기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg001_f0075-0139.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg001_f0075-0139",
+    "video_path": "data/raw_keypoints/kick/기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg001_f0075-0139.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "kick",
+    "label": 4,
+    "video_name": "기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg001_f0075-0139",
+    "video_path": "data/raw_keypoints/kick/기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg001_f0075-0139.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg024_f1140-1190",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg024_f1140-1190.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg024_f1140-1190",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg024_f1140-1190.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096",
+    "video_path": "data/raw_keypoints/punch/반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096",
+    "video_path": "data/raw_keypoints/punch/반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096",
+    "video_path": "data/raw_keypoints/punch/반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096",
+    "video_path": "data/raw_keypoints/punch/반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096.npz",
+    "start_frame": 45,
+    "end_frame": 74
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096",
+    "video_path": "data/raw_keypoints/punch/반드시_알아야_하는_복싱_콤비네이션_1._원-투-훅-투_#복싱_#킥복싱_#mma_seg000_f0000-0096.npz",
+    "start_frame": 60,
+    "end_frame": 89
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg000_f0000-0048",
+    "video_path": "data/raw_keypoints/punch/Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg000_f0000-0048.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg000_f0000-0048",
+    "video_path": "data/raw_keypoints/punch/Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg000_f0000-0048.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg001_f0058-0103",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg001_f0058-0103.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg001_f0058-0103",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg001_f0058-0103.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg002_f0090-0132",
+    "video_path": "data/raw_keypoints/punch/Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg002_f0090-0132.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg000_f0000-0057",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg000_f0000-0057.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg000_f0000-0057",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg000_f0000-0057.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg002_f0104-0136",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg002_f0104-0136.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg003_f0133-0197",
+    "video_path": "data/raw_keypoints/punch/Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg003_f0133-0197.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg003_f0133-0197",
+    "video_path": "data/raw_keypoints/punch/Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg003_f0133-0197.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg003_f0133-0197",
+    "video_path": "data/raw_keypoints/punch/Jab_Cross_Hook_Uppercut_Basic_Punching_Speed_#viral_#martialartslife_#boxing_seg003_f0133-0197.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 45,
+    "end_frame": 74
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 60,
+    "end_frame": 89
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 75,
+    "end_frame": 104
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 90,
+    "end_frame": 119
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 105,
+    "end_frame": 134
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 120,
+    "end_frame": 149
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 135,
+    "end_frame": 164
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008",
+    "video_path": "data/raw_keypoints/punch/주먹_원투_잘치는법_어렵지않아요_seg010_f0821-1008.npz",
+    "start_frame": 150,
+    "end_frame": 179
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Boxing_Punch_Power_Tutorial__How_To_Punch_With_Maximum_Power_&_Protect_Your_Knuckles_seg003_f0194-0257",
+    "video_path": "data/raw_keypoints/punch/Boxing_Punch_Power_Tutorial__How_To_Punch_With_Maximum_Power_&_Protect_Your_Knuckles_seg003_f0194-0257.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Boxing_Punch_Power_Tutorial__How_To_Punch_With_Maximum_Power_&_Protect_Your_Knuckles_seg003_f0194-0257",
+    "video_path": "data/raw_keypoints/punch/Boxing_Punch_Power_Tutorial__How_To_Punch_With_Maximum_Power_&_Protect_Your_Knuckles_seg003_f0194-0257.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "Boxing_Punch_Power_Tutorial__How_To_Punch_With_Maximum_Power_&_Protect_Your_Knuckles_seg003_f0194-0257",
+    "video_path": "data/raw_keypoints/punch/Boxing_Punch_Power_Tutorial__How_To_Punch_With_Maximum_Power_&_Protect_Your_Knuckles_seg003_f0194-0257.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg009_f0433-0502",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg009_f0433-0502.npz",
+    "start_frame": 0,
+    "end_frame": 29
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg009_f0433-0502",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg009_f0433-0502.npz",
+    "start_frame": 15,
+    "end_frame": 44
+  },
+  {
+    "split": "val",
+    "class_name": "punch",
+    "label": 0,
+    "video_name": "How_to_Punch_Correctly_seg009_f0433-0502",
+    "video_path": "data/raw_keypoints/punch/How_to_Punch_Correctly_seg009_f0433-0502.npz",
+    "start_frame": 30,
+    "end_frame": 59
+  }
+]

@@ -1,16 +1,8 @@
 import os
-import sys
-from glob import glob
 import numpy as np
 import pandas as pd
-
-
-try:
-    from scipy.signal import savgol_filter
-    HAS_SCIPY = True
-except ImportError:
-    HAS_SCIPY = False
-
+from glob import glob
+import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 if ROOT not in sys.path:
@@ -26,89 +18,59 @@ os.makedirs(OUT_DIR, exist_ok=True)
 def load_raw_keypoints(npz_path):
     """Load BlazePose raw data (T,33,3)."""
     data = np.load(npz_path, allow_pickle=True)["data"]
-    df = pd.DataFrame(data, columns=["frame", "landmark", "x", "y", "z", "visibility"])
+    df = pd.DataFrame(data, columns=["frame","landmark","x","y","z","visibility"])
 
     pts_seq = []
 
     for f, group in df.groupby("frame"):
         group = group.sort_values("landmark")
-        pts = group[["x", "y", "z"]].values  
+        pts = group[["x","y","z"]].values  # (33,3)
         pts_seq.append(pts)
 
-    return np.array(pts_seq)   
-
-
-def apply_temporal_smoothing(seq, window_size=7, polyorder=2):
-  
-    T = seq.shape[0]
-    if T < window_size:
-        return seq
-
-
-    if HAS_SCIPY:
-        if window_size % 2 == 0:
-            window_size += 1
-        return savgol_filter(seq, window_length=window_size, polyorder=polyorder, axis=0)
-
-   
-    pad = window_size // 2
-    padded = np.pad(seq, ((pad, pad), (0, 0), (0, 0)), mode="edge")
-    kernel = np.ones(window_size) / window_size
-    smoothed = np.apply_along_axis(lambda m: np.convolve(m, kernel, mode="valid"), axis=0, arr=padded)
-    return smoothed
-
-
-def create_height_only_target(raw_seq):
-   
-    seq = raw_seq.copy()
-
-    LEFT_FOOT = 31
-    RIGHT_FOOT = 32
-
-    foot_y = np.minimum(seq[:, LEFT_FOOT, 1], seq[:, RIGHT_FOOT, 1])
-    frame_ground = foot_y[:, None]
-
-    seq[:, :, 1] -= frame_ground
-    seq[:, :, 1] = np.maximum(seq[:, :, 1], 0)
-
-    return seq
+    return np.array(pts_seq)   # (T,33,3)
 
 
 def create_height_corrected_target(raw_seq):
- 
+    """
+    raw_seq: (T,33,3)
+    Return target height corrected (T,33,3)
+    """
+
     seq = raw_seq.copy()
 
-
-    seq = apply_temporal_smoothing(seq, window_size=7, polyorder=2)
-
-
+    # BlazePose foot joints
     LEFT_FOOT = 31
     RIGHT_FOOT = 32
 
-
+    # 모든 프레임에서 발의 y값 중 최소값 → ground level
     foot_y = np.minimum(seq[:, LEFT_FOOT, 1], seq[:, RIGHT_FOOT, 1])
-
     
+    # reshape to (T,1) → broadcast to (T,33)
     frame_ground = foot_y[:, None]
 
-
+    # 전체 시퀀스를 ground=0으로 맞춤
     seq[:, :, 1] -= frame_ground
 
-  
+    # 땅 아래(-)로 떨어지지 않게 clamp
     seq[:, :, 1] = np.maximum(seq[:, :, 1], 0)
 
     return seq
 
-
 def export_unity_csv(motion, output_path):
-   
+    """
+    motion: (T, 33, 3)
+    Export Unity-compatible CSV.
+    """
+
     T, n_landmarks, _ = motion.shape
 
     rows = []
 
     for t in range(T):
         for landmark in range(n_landmarks):
+
             x, y, z = motion[t, landmark]
+
             rows.append([
                 t,
                 landmark,
@@ -130,7 +92,7 @@ def export_unity_csv(motion, output_path):
         ]
     )
 
-
+    # 문자열 경로 처리
     output_path = os.path.abspath(output_path)
 
     os.makedirs(
@@ -149,40 +111,40 @@ def export_unity_csv(motion, output_path):
     print(f"Landmarks: {n_landmarks}")
     print(f"Total rows: {len(df)}")
 
-
 def main():
-    paths = glob(os.path.join(RAW_KEYPOINTS_DIR, "**", "*.npz"), recursive=True)
+    paths = glob(f"{RAW_KEYPOINTS_DIR}/*.npz")
     print(f"Found {len(paths)} raw keypoint files")
-
-    if not paths:
-        print("No .npz files found.")
-        return
 
     for path in paths:
         base = os.path.basename(path).replace(".npz", "")
 
-        raw_seq = load_raw_keypoints(path)      
+        # -------------------------------
+        # 1) Load raw BlazePose sequence
+        # -------------------------------
+        raw_seq = load_raw_keypoints(path)      # (T,33,3)
         raw_out_path = os.path.join(OUT_DIR, f"{base}_raw.npy")
         np.save(raw_out_path, raw_seq)
         print(f"Saved raw → {raw_out_path}")
 
-        no_smooth_seq = create_height_only_target(raw_seq)
-        no_smooth_csv_path = os.path.join(OUT_DIR, f"{base}_no_smooth.csv")
-        export_unity_csv(no_smooth_seq, no_smooth_csv_path)
-
+        # ---------------------------------------
+        # 2) Create height-corrected target (GT)
+        # ---------------------------------------
         target_seq = create_height_corrected_target(raw_seq)
         target_out_path = os.path.join(OUT_DIR, f"{base}_target.npy")
         np.save(target_out_path, target_seq)
         print(f"Saved target → {target_out_path}")
 
-        smoothed_csv_path = os.path.join(OUT_DIR, f"{base}_smoothed.csv")
-        export_unity_csv(target_seq, smoothed_csv_path)
+        OUTPUT_PATH = (
+                os.path.join(OUT_DIR,
+                f"{base}_target.csv")
+            )
+        export_unity_csv(target_seq,OUTPUT_PATH)
 
     print("\nDone processing all keypoint files.")
 
-
+    # IF you want to visualize the output
     vis = PoseViser(fps=60)
-    raw = np.load(os.path.join(OUT_DIR, "illusion_target.npy"))
+    raw = np.load(f"./data/processed/{base}_target.npy")
     print(raw.shape)
     vis.play_sequence(raw)
 

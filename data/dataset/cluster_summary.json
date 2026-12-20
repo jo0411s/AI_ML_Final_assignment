@@ -1,0 +1,542 @@
+[
+  {
+    "cluster_id": 0,
+    "assigned_class": "idle",
+    "count_windows": 211,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 3.556,
+    "dist_p90": 6.0456,
+    "dist_max": 10.6115,
+    "base_threshold": 5.9486,
+    "effective_threshold": 5.9486,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_0_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 1.947055459022522,
+        "split": "val",
+        "video_name": "하이가드_정확히뭔데__#복싱_seg004_f0371-0601",
+        "video_path": "data/raw_keypoints/하이가드_정확히뭔데__#복싱/하이가드_정확히뭔데__#복싱_seg004_f0371-0601.npz",
+        "start_frame": 165,
+        "end_frame": 194
+      },
+      {
+        "distance": 1.9731327295303345,
+        "split": "val",
+        "video_name": "하이가드_정확히뭔데__#복싱_seg004_f0371-0601",
+        "video_path": "data/raw_keypoints/하이가드_정확히뭔데__#복싱/하이가드_정확히뭔데__#복싱_seg004_f0371-0601.npz",
+        "start_frame": 150,
+        "end_frame": 179
+      },
+      {
+        "distance": 2.047259569168091,
+        "split": "train",
+        "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg003_f0174-0564",
+        "video_path": "data/raw_keypoints/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg003_f0174-0564.npz",
+        "start_frame": 255,
+        "end_frame": 284
+      },
+      {
+        "distance": 2.123373508453369,
+        "split": "train",
+        "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg003_f0174-0564",
+        "video_path": "data/raw_keypoints/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg003_f0174-0564.npz",
+        "start_frame": 240,
+        "end_frame": 269
+      },
+      {
+        "distance": 2.1852571964263916,
+        "split": "train",
+        "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630",
+        "video_path": "data/raw_keypoints/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg003_f0372-0630.npz",
+        "start_frame": 105,
+        "end_frame": 134
+      }
+    ]
+  },
+  {
+    "cluster_id": 1,
+    "assigned_class": "idle",
+    "count_windows": 62,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 9.2289,
+    "dist_p90": 12.777,
+    "dist_max": 14.8957,
+    "base_threshold": 15.0904,
+    "effective_threshold": 15.0904,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_1_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 5.718228816986084,
+        "split": "train",
+        "video_name": "How_to_Punch_Correctly_seg023_f1084-1139",
+        "video_path": "data/raw_keypoints/How_to_Punch_Correctly/How_to_Punch_Correctly_seg023_f1084-1139.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 6.15769624710083,
+        "split": "train",
+        "video_name": "How_to_Punch_Correctly_seg019_f0922-0952",
+        "video_path": "data/raw_keypoints/How_to_Punch_Correctly/How_to_Punch_Correctly_seg019_f0922-0952.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 6.332525253295898,
+        "split": "train",
+        "video_name": "How_to_Punch_Correctly_seg018_f0862-0921",
+        "video_path": "data/raw_keypoints/How_to_Punch_Correctly/How_to_Punch_Correctly_seg018_f0862-0921.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 6.490238666534424,
+        "split": "train",
+        "video_name": "How_to_Punch_Correctly_seg022_f1052-1083",
+        "video_path": "data/raw_keypoints/How_to_Punch_Correctly/How_to_Punch_Correctly_seg022_f1052-1083.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 6.493118762969971,
+        "split": "train",
+        "video_name": "How_to_Punch_Correctly_seg000_f0000-0057",
+        "video_path": "data/raw_keypoints/How_to_Punch_Correctly/How_to_Punch_Correctly_seg000_f0000-0057.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      }
+    ]
+  },
+  {
+    "cluster_id": 2,
+    "assigned_class": "idle",
+    "count_windows": 198,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 6.4537,
+    "dist_p90": 9.2945,
+    "dist_max": 13.9565,
+    "base_threshold": 9.7013,
+    "effective_threshold": 9.7013,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_2_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 3.816426992416382,
+        "split": "train",
+        "video_name": "주먹_원투_잘치는법_어렵지않아요_seg005_f0523-0580",
+        "video_path": "data/raw_keypoints/주먹_원투_잘치는법_어렵지않아요/주먹_원투_잘치는법_어렵지않아요_seg005_f0523-0580.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 4.003610134124756,
+        "split": "val",
+        "video_name": "Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg001_f0059-0135",
+        "video_path": "data/raw_keypoints/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing/Solid_Defense___Mastering_the_Art_of_Guard_Position_in_Boxing_seg001_f0059-0135.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 4.157433986663818,
+        "split": "train",
+        "video_name": "Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg000_f0000-0230",
+        "video_path": "data/raw_keypoints/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques/Learn_the_Basic_Boxing_Stance__Essential_Tips_and_Techniques_seg000_f0000-0230.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 4.188255786895752,
+        "split": "train",
+        "video_name": "Want_strong_kicks__Try_these_tips_seg003_f0136-0195",
+        "video_path": "data/raw_keypoints/Want_strong_kicks__Try_these_tips/Want_strong_kicks__Try_these_tips_seg003_f0136-0195.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 4.271638870239258,
+        "split": "train",
+        "video_name": "주먹_원투_잘치는법_어렵지않아요_seg005_f0523-0580",
+        "video_path": "data/raw_keypoints/주먹_원투_잘치는법_어렵지않아요/주먹_원투_잘치는법_어렵지않아요_seg005_f0523-0580.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      }
+    ]
+  },
+  {
+    "cluster_id": 3,
+    "assigned_class": "idle",
+    "count_windows": 52,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 8.5376,
+    "dist_p90": 14.9073,
+    "dist_max": 20.0271,
+    "base_threshold": 12.57,
+    "effective_threshold": 12.57,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_3_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 6.540454387664795,
+        "split": "train",
+        "video_name": "🥊_Master_the_Peek-a-Boo_Boxing_Stance_seg001_f0124-0239",
+        "video_path": "data/raw_keypoints/🥊_Master_the_Peek-a-Boo_Boxing_Stance/🥊_Master_the_Peek-a-Boo_Boxing_Stance_seg001_f0124-0239.npz",
+        "start_frame": 75,
+        "end_frame": 104
+      },
+      {
+        "distance": 6.679385185241699,
+        "split": "train",
+        "video_name": "성공하면_레벨업!_무한쉐도우콤보_#복싱_#boxing_#boxraw_#복싱훈련_#boxingtraining_seg010_f0498-0544",
+        "video_path": "data/raw_keypoints/성공하면_레벨업!_무한쉐도우콤보_#복싱_#boxing_#boxraw_#복싱훈련_#boxingtraining/성공하면_레벨업!_무한쉐도우콤보_#복싱_#boxing_#boxraw_#복싱훈련_#boxingtraining_seg010_f0498-0544.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 6.769857406616211,
+        "split": "train",
+        "video_name": "주먹_원투_잘치는법_어렵지않아요_seg011_f1009-1057",
+        "video_path": "data/raw_keypoints/주먹_원투_잘치는법_어렵지않아요/주먹_원투_잘치는법_어렵지않아요_seg011_f1009-1057.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 6.833228588104248,
+        "split": "train",
+        "video_name": "성공하면_레벨업!_무한쉐도우콤보_#복싱_#boxing_#boxraw_#복싱훈련_#boxingtraining_seg013_f0636-0669",
+        "video_path": "data/raw_keypoints/성공하면_레벨업!_무한쉐도우콤보_#복싱_#boxing_#boxraw_#복싱훈련_#boxingtraining/성공하면_레벨업!_무한쉐도우콤보_#복싱_#boxing_#boxraw_#복싱훈련_#boxingtraining_seg013_f0636-0669.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 6.8399810791015625,
+        "split": "val",
+        "video_name": "🥊_MASTER_BOXING_DEFENSE_DIGITS!_🔥#Boxing_#BoxingTraining_#BoxingDefense_#HeadMovement_#boxingskills_seg001_f0042-0107",
+        "video_path": "data/raw_keypoints/🥊_MASTER_BOXING_DEFENSE_DIGITS!_🔥#Boxing_#BoxingTraining_#BoxingDefense_#HeadMovement_#boxingskills/🥊_MASTER_BOXING_DEFENSE_DIGITS!_🔥#Boxing_#BoxingTraining_#BoxingDefense_#HeadMovement_#boxingskills_seg001_f0042-0107.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      }
+    ]
+  },
+  {
+    "cluster_id": 4,
+    "assigned_class": "idle",
+    "count_windows": 5,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 14.6343,
+    "dist_p90": 21.8851,
+    "dist_max": 23.1221,
+    "base_threshold": 25.9546,
+    "effective_threshold": 25.9546,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_4_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 10.816596031188965,
+        "split": "train",
+        "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg004_f0245-0289",
+        "video_path": "data/raw_keypoints/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg004_f0245-0289.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 14.316696166992188,
+        "split": "train",
+        "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg007_f0386-0441",
+        "video_path": "data/raw_keypoints/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg007_f0386-0441.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 14.634313583374023,
+        "split": "train",
+        "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336",
+        "video_path": "data/raw_keypoints/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 20.02967071533203,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg001_f0055-0095",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg001_f0055-0095.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 23.122121810913086,
+        "split": "train",
+        "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg007_f0805-0840",
+        "video_path": "data/raw_keypoints/대다수가_잘못하고_있는_스쿼트_자세/대다수가_잘못하고_있는_스쿼트_자세_seg007_f0805-0840.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      }
+    ]
+  },
+  {
+    "cluster_id": 5,
+    "assigned_class": "idle",
+    "count_windows": 15,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 6.9639,
+    "dist_p90": 10.2595,
+    "dist_max": 12.1153,
+    "base_threshold": 10.3472,
+    "effective_threshold": 10.3472,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_5_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 5.5856218338012695,
+        "split": "train",
+        "video_name": "기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg000_f0000-0074",
+        "video_path": "data/raw_keypoints/기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick/기본_발차기_앞차기_훈련_#tj_#taekwondo_#poomsae_#kick_#frontkick_seg000_f0000-0074.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 5.8229217529296875,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg004_f0189-0233",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg004_f0189-0233.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 6.061361789703369,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg003_f0130-0188",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg003_f0130-0188.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 6.238722801208496,
+        "split": "val",
+        "video_name": "Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg002_f0078-0148",
+        "video_path": "data/raw_keypoints/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg002_f0078-0148.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 6.461053371429443,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg004_f0189-0233",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg004_f0189-0233.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      }
+    ]
+  },
+  {
+    "cluster_id": 6,
+    "assigned_class": "idle",
+    "count_windows": 62,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 5.6523,
+    "dist_p90": 8.918,
+    "dist_max": 11.6653,
+    "base_threshold": 8.6711,
+    "effective_threshold": 8.6711,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_6_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 2.453172445297241,
+        "split": "train",
+        "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg002_f0086-0152",
+        "video_path": "data/raw_keypoints/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg002_f0086-0152.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 3.5696499347686768,
+        "split": "train",
+        "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg008_f0446-0650",
+        "video_path": "data/raw_keypoints/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg008_f0446-0650.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 3.815412759780884,
+        "split": "train",
+        "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg005_f0227-0376",
+        "video_path": "data/raw_keypoints/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg005_f0227-0376.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 3.8560543060302734,
+        "split": "val",
+        "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg007_f0411-0445",
+        "video_path": "data/raw_keypoints/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg007_f0411-0445.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 4.008020401000977,
+        "split": "val",
+        "video_name": "85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg009_f0651-0696",
+        "video_path": "data/raw_keypoints/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)/85%이상이_잘못_알고_있는_스쿼트자세!!(아직도_이렇게하시나요.._)_seg009_f0651-0696.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      }
+    ]
+  },
+  {
+    "cluster_id": 7,
+    "assigned_class": "idle",
+    "count_windows": 18,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 9.2292,
+    "dist_p90": 15.7807,
+    "dist_max": 17.8184,
+    "base_threshold": 13.1914,
+    "effective_threshold": 13.1914,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_7_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 6.572521686553955,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg011_f0491-0544",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg011_f0491-0544.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 7.780846118927002,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg010_f0444-0490",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg010_f0444-0490.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 8.005014419555664,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg006_f0281-0341",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg006_f0281-0341.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 8.07890796661377,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg006_f0281-0341",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg006_f0281-0341.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 8.449905395507812,
+        "split": "train",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg013_f0577-0629",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg013_f0577-0629.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      }
+    ]
+  },
+  {
+    "cluster_id": 8,
+    "assigned_class": "idle",
+    "count_windows": 22,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 4.5417,
+    "dist_p90": 9.0331,
+    "dist_max": 9.8442,
+    "base_threshold": 9.5594,
+    "effective_threshold": 9.5594,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_8_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 2.4700043201446533,
+        "split": "train",
+        "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg005_f0409-0532",
+        "video_path": "data/raw_keypoints/대다수가_잘못하고_있는_스쿼트_자세/대다수가_잘못하고_있는_스쿼트_자세_seg005_f0409-0532.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 2.7090296745300293,
+        "split": "train",
+        "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg012_f1035-1080",
+        "video_path": "data/raw_keypoints/대다수가_잘못하고_있는_스쿼트_자세/대다수가_잘못하고_있는_스쿼트_자세_seg012_f1035-1080.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 2.7974061965942383,
+        "split": "train",
+        "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg000_f0000-0069",
+        "video_path": "data/raw_keypoints/대다수가_잘못하고_있는_스쿼트_자세/대다수가_잘못하고_있는_스쿼트_자세_seg000_f0000-0069.npz",
+        "start_frame": 30,
+        "end_frame": 59
+      },
+      {
+        "distance": 2.8038127422332764,
+        "split": "train",
+        "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg012_f1035-1080",
+        "video_path": "data/raw_keypoints/대다수가_잘못하고_있는_스쿼트_자세/대다수가_잘못하고_있는_스쿼트_자세_seg012_f1035-1080.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 2.895318031311035,
+        "split": "val",
+        "video_name": "대다수가_잘못하고_있는_스쿼트_자세_seg010_f0942-0997",
+        "video_path": "data/raw_keypoints/대다수가_잘못하고_있는_스쿼트_자세/대다수가_잘못하고_있는_스쿼트_자세_seg010_f0942-0997.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      }
+    ]
+  },
+  {
+    "cluster_id": 9,
+    "assigned_class": "idle",
+    "count_windows": 27,
+    "rejected_to_idle_windows": 0,
+    "dist_median": 10.848,
+    "dist_p90": 16.0567,
+    "dist_max": 19.0664,
+    "base_threshold": 15.4176,
+    "effective_threshold": 15.4176,
+    "representative_npy": "data/clustered_clips/rep_clips/cluster_9_rep.npy",
+    "closest_samples": [
+      {
+        "distance": 7.023864269256592,
+        "split": "val",
+        "video_name": "Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg000_f0000-0054",
+        "video_path": "data/raw_keypoints/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts/Do_these_Exercises_to_Improve_Your_Kicks_&_Balance🥋_#shorts_seg000_f0000-0054.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 8.249342918395996,
+        "split": "train",
+        "video_name": "Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg005_f0237-0300",
+        "video_path": "data/raw_keypoints/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg005_f0237-0300.npz",
+        "start_frame": 15,
+        "end_frame": 44
+      },
+      {
+        "distance": 8.588299751281738,
+        "split": "train",
+        "video_name": "Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg006_f0301-0356",
+        "video_path": "data/raw_keypoints/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg006_f0301-0356.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 8.72128963470459,
+        "split": "train",
+        "video_name": "태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336",
+        "video_path": "data/raw_keypoints/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick/태권도_기본발차기_#태권도_#기본발차기_#앞차기_#돌려차기_#옆차기_#taekwondo_#kicks_#frontkick_#roundhousekick_#sidekick_seg005_f0290-0336.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      },
+      {
+        "distance": 9.220038414001465,
+        "split": "train",
+        "video_name": "Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg000_f0000-0033",
+        "video_path": "data/raw_keypoints/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt/Front_Kick_Tutorial!_🥋_#martialarts_#taekwondo_#tutorial_#frontkick_#shorts_#태권도_#앞차기_#blackbelt_seg000_f0000-0033.npz",
+        "start_frame": 0,
+        "end_frame": 29
+      }
+    ]
+  }
+]

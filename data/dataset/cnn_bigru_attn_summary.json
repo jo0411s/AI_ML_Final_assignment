@@ -1,0 +1,109 @@
+{
+  "model_name": "CNNBiGRUAttention",
+  "checkpoint_metric": "val_loss",
+  "num_params": 98438,
+  "device": "cpu",
+  "seed": 42,
+  "input_shape": [
+    30,
+    98
+  ],
+  "feature_mode": "rich",
+  "align_yaw": true,
+  "clip_norm_val": 10.0,
+  "use_mirror_aug": false,
+  "use_noise_aug": false,
+  "use_class_weights": true,
+  "class_weight_power": 0.5,
+  "class_weights": {
+    "punch": 0.8793,
+    "defense": 0.8414,
+    "dodge": 0.7027,
+    "idle": 1.5033,
+    "kick": 1.0734
+  },
+  "label_smoothing": 0.05,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "t_max": 120,
+    "eta_min": 1e-05
+  },
+  "batch_size": 32,
+  "epochs_run": 40,
+  "best_epoch": 15,
+  "model_config": {
+    "in_dim": 98,
+    "n_classes": 5,
+    "conv_channels": [
+      64,
+      64
+    ],
+    "kernel_size": 3,
+    "conv_dropout": 0.25,
+    "gru_hidden": 64,
+    "num_gru_layers": 1,
+    "gru_dropout": 0.2,
+    "attn_hidden": 64,
+    "fc_hidden": 64,
+    "head_dropout": 0.35
+  },
+  "train_counts": {
+    "punch": 76,
+    "defense": 83,
+    "dodge": 119,
+    "idle": 26,
+    "kick": 51
+  },
+  "val_counts": {
+    "punch": 35,
+    "defense": 34,
+    "dodge": 30,
+    "idle": 2,
+    "kick": 16
+  },
+  "best_val_loss": 0.4531,
+  "best_val_acc": 0.8889,
+  "best_val_bal_acc": 0.7302,
+  "val_confusion_matrix": [
+    [
+      26,
+      8,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      33,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      15
+    ]
+  ]
+}
