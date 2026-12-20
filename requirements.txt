@@ -1,0 +1,12 @@
+Python 3.10.22
+
+mediapipe==0.10.21
+moviepy==1.0.3
+pandas==2.3.3
+pip==26.2.2
+pymongo==4.2.0
+pytubefix==11.2.1
+scikit-learn==1.7.2
+torchvision==0.29.2
+viser==1.1.1
+wheel==0.48.0
